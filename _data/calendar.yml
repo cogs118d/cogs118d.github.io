@@ -291,6 +291,9 @@
     due: ["Final Project (slides & video)*"]
   wed:
     date: Dec 9
+    due:
+      - name: Post-course survey
+        url: https://docs.google.com/forms/d/e/1FAIpQLSccs300fCDt41KB7_H6F1AyZdWcf_0-uUraGoIh-5xSrpwc1g/viewform?usp=dialog
   fri:
     date: Dec 11
     event: NO FINAL EXAM
